@@ -11,12 +11,15 @@ export interface Task {
   subject?: string;
   dueDate?: number; // timestamp
   columnId: string;
+  progress: number; // 0-100
+  tags: string[];
   createdAt: number;
   updatedAt: number;
 }
 
 export interface UserStats {
   streak: number;
+  points: number;
   lastCompletedDate: string; // YYYY-MM-DD
   tasksCompletedToday: number;
   completedHistory: Record<string, number>;
